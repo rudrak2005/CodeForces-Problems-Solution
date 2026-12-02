@@ -7,14 +7,10 @@ int main() {
  
     int t;
     cin >> t;
- 
     while (t--) {
         long long a, b, c;
         cin >> a >> b >> c;
- 
-        long long d = a - b;
- 
-        cout << max(llabs(d), llabs(d + c)) << '
+        cout << max(abs(a - b), a + c - b) << '
 ';
     }
  
