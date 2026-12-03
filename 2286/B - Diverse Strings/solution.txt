@@ -1,0 +1,48 @@
+import java.io.BufferedReader
+import java.io.InputStreamReader
+import java.util.StringTokenizer
+ 
+private val input = BufferedReader(InputStreamReader(System.`in`))
+private var tokens = StringTokenizer("")
+ 
+private fun readToken(): String {
+    while (!tokens.hasMoreTokens()) {
+        tokens = StringTokenizer(input.readLine())
+    }
+    return tokens.nextToken()
+}
+ 
+private fun readInt(): Int = readToken().toInt()
+ 
+ 
+object DiverseKit {
+ 
+    const val ALPHABET_SIZE = 26
+    private const val LOWERCASE_MASK = 31    
+    private const val SINGLE_RUN_EDGES = 2     
+ 
+    fun isDiverse(word: String): Boolean {
+        val wordLength = word.length
+        if (wordLength == 0 || wordLength > ALPHABET_SIZE) return false
+ 
+        var letterMask = 0
+        for (letter in word) {
+            letterMask = letterMask or (1 shl (letter.code and LOWERCASE_MASK))
+        }
+        return Integer.bitCount(letterMask) == wordLength &&
+               Integer.bitCount(letterMask xor (letterMask shl 1)) == SINGLE_RUN_EDGES
+    }
+}
+ 
+fun main() {
+    val testCases = readInt()
+    val output = StringBuilder()
+ 
+    repeat(testCases) {
+        val word = readToken()
+        output.append(if (DiverseKit.isDiverse(word)) "Yes" else "No").append('
+')
+    }
+ 
+    print(output)
+}
