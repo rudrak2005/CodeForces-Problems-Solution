@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 10 | 11 |
+| 11 | 11 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (1)
+- [Uncategorized](#uncategorized) (2)
 - [binary search](#binary-search) (2)
 - [brute force](#brute-force) (4)
 - [constructive algorithms](#constructive-algorithms) (2)
@@ -31,6 +31,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2286B | [Diverse Strings](https://codeforces.com/contest/2286/problem/B) | Unrated | [Kotlin 1.7](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2286/B%20-%20Diverse%20Strings/solution.txt) |
+| 2286C | [Array Stabilization](https://codeforces.com/contest/2286/problem/C) | Unrated | [Kotlin 1.7](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2286/C%20-%20Array%20Stabilization/solution.txt) |
 
 ### binary search
 
