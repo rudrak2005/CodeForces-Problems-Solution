@@ -1,0 +1,49 @@
+import java.io.BufferedReader
+import java.io.InputStreamReader
+import java.io.StreamTokenizer
+ 
+private val reader = StreamTokenizer(BufferedReader(InputStreamReader(System.`in`)))
+private fun readInt(): Int { reader.nextToken(); return reader.nval.toInt() }
+ 
+fun main() {
+    val n = readInt()
+ 
+    var smallest       = Int.MAX_VALUE
+    var secondSmallest = Int.MAX_VALUE
+    var largest        = Int.MIN_VALUE
+    var secondLargest  = Int.MIN_VALUE
+ 
+    var i = 0
+    while (i + 1 < n) {
+        val x = readInt(); val y = readInt()
+        val pairLow  = minOf(x, y)
+        val pairHigh = maxOf(x, y)
+ 
+      
+        if (pairLow < smallest) {
+            secondSmallest = minOf(smallest, pairHigh)
+            smallest = pairLow
+        } else {
+            secondSmallest = minOf(secondSmallest, pairLow)
+        }
+ 
+ 
+        if (pairHigh > largest) {
+            secondLargest = maxOf(largest, pairLow)
+            largest = pairHigh
+        } else {
+            secondLargest = maxOf(secondLargest, pairHigh)
+        }
+        i += 2
+    }
+ 
+    if (i < n) {                       
+        val v = readInt()
+        if (v <= smallest) { secondSmallest = smallest; smallest = v }
+        else if (v < secondSmallest) secondSmallest = v
+        if (v >= largest) { secondLargest = largest; largest = v }
+        else if (v > secondLargest) secondLargest = v
+    }
+ 
+    print(minOf(largest - secondSmallest, secondLargest - smallest))
+}
