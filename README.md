@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 12 | 11 |
+| 13 | 11 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (3)
 - [binary search](#binary-search) (2)
 - [brute force](#brute-force) (4)
 - [constructive algorithms](#constructive-algorithms) (2)
@@ -32,6 +32,7 @@
 |---|---------|------------|----------|
 | 2286B | [Diverse Strings](https://codeforces.com/contest/2286/problem/B) | Unrated | [Kotlin 1.7](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2286/B%20-%20Diverse%20Strings/solution.txt) |
 | 2286C | [Array Stabilization](https://codeforces.com/contest/2286/problem/C) | Unrated | [Kotlin 1.7](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2286/C%20-%20Array%20Stabilization/solution.txt) |
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 
 ### binary search
 
