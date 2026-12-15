@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 15 | 13 |
+| 16 | 13 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (3)
+- [Uncategorized](#uncategorized) (4)
 - [binary search](#binary-search) (2)
 - [brute force](#brute-force) (4)
 - [combinatorics](#combinatorics) (1)
@@ -35,6 +35,7 @@
 | 2286B | [Diverse Strings](https://codeforces.com/contest/2286/problem/B) | Unrated | [Kotlin 1.7](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2286/B%20-%20Diverse%20Strings/solution.txt) |
 | 2286C | [Array Stabilization](https://codeforces.com/contest/2286/problem/C) | Unrated | [Kotlin 1.7](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2286/C%20-%20Array%20Stabilization/solution.txt) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
+| 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.cpp) |
 
 ### binary search
 
