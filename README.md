@@ -14,16 +14,16 @@
 
 - [Uncategorized](#uncategorized) (5)
 - [binary search](#binary-search) (2)
-- [brute force](#brute-force) (5)
+- [bitmasks](#bitmasks) (1)
+- [brute force](#brute-force) (4)
 - [combinatorics](#combinatorics) (1)
-- [constructive algorithms](#constructive-algorithms) (3)
+- [constructive algorithms](#constructive-algorithms) (4)
 - [data structures](#data-structures) (1)
 - [dp](#dp) (1)
 - [games](#games) (2)
 - [greedy](#greedy) (7)
 - [implementation](#implementation) (2)
 - [math](#math) (5)
-- [number theory](#number-theory) (1)
 - [sortings](#sortings) (1)
 - [strings](#strings) (1)
 - [two pointers](#two-pointers) (1)
@@ -47,6 +47,12 @@
 | 2273A | [Lavencia Oranges](https://codeforces.com/contest/2273/problem/A) | 1300 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2273/A%20-%20Lavencia%20Oranges/solution.cpp) |
 | 2275D | [Precision Alignment](https://codeforces.com/contest/2275/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2275/D%20-%20Precision%20Alignment/solution.cpp) |
 
+### bitmasks
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2283C | [Big XOR](https://codeforces.com/contest/2283/problem/C) | 1300 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2283/C%20-%20Big%20XOR/solution.cpp) |
+
 ### brute force
 
 | # | Problem | Difficulty | Solution |
@@ -55,7 +61,6 @@
 | 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.cpp) |
 | 2275C | [Unrequited Love](https://codeforces.com/contest/2275/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2275/C%20-%20Unrequited%20Love/solution.cpp) |
 | 2275D | [Precision Alignment](https://codeforces.com/contest/2275/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2275/D%20-%20Precision%20Alignment/solution.cpp) |
-| 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.cpp) |
 
 ### combinatorics
 
@@ -69,6 +74,7 @@
 |---|---------|------------|----------|
 | 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.cpp) |
 | 2273A | [Lavencia Oranges](https://codeforces.com/contest/2273/problem/A) | 1300 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2273/A%20-%20Lavencia%20Oranges/solution.cpp) |
+| 2283C | [Big XOR](https://codeforces.com/contest/2283/problem/C) | 1300 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2283/C%20-%20Big%20XOR/solution.cpp) |
 | 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.cpp) |
 
 ### data structures
@@ -118,12 +124,6 @@
 | 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.cpp) |
 | 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.cpp) |
 | 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2285/B%20-%20Diverse%20String/solution.cpp) |
-
-### number theory
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.cpp) |
 
 ### sortings
 
