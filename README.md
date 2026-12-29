@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 26 | 17 |
+| 27 | 17 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (5)
+- [Uncategorized](#uncategorized) (6)
 - [binary search](#binary-search) (2)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (6)
@@ -41,6 +41,7 @@
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 | 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.cpp) |
 | 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/rudrak2005/CodeForces-Problems-Solution/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
 
 ### binary search
 
